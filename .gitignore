@@ -1,0 +1,9 @@
+# Compiled Java bytecode
+out/
+*.class
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
